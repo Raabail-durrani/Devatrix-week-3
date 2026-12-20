@@ -1,0 +1,9 @@
+[
+  {
+    "order_id": "ORD-1001",
+    "issue": "Package is late",
+    "message": "Support ticket draft for order ORD-1001. Customer issue: Package is late",
+    "ticket_id": "TKT-001",
+    "status": "saved_after_confirmation"
+  }
+]
