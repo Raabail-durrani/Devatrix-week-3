@@ -1,0 +1,14 @@
+[
+  {"product_id": "PRD-01", "name": "Wireless Mouse", "price": 2499, "stock": 14},
+  {"product_id": "PRD-02", "name": "Mechanical Keyboard", "price": 7499, "stock": 8},
+  {"product_id": "PRD-03", "name": "USB-C Cable", "price": 899, "stock": 120},
+  {"product_id": "PRD-04", "name": "Laptop Stand", "price": 3999, "stock": 0},
+  {"product_id": "PRD-05", "name": "Bluetooth Headphones", "price": 5999, "stock": 23},
+  {"product_id": "PRD-06", "name": "Webcam HD", "price": 4599, "stock": 5},
+  {"product_id": "PRD-07", "name": "Desk Lamp", "price": 2899, "stock": 31},
+  {"product_id": "PRD-08", "name": "Phone Holder", "price": 1299, "stock": 47},
+  {"product_id": "PRD-09", "name": "Notebook Pack", "price": 799, "stock": 200},
+  {"product_id": "PRD-10", "name": "Water Bottle", "price": 1599, "stock": 2},
+  {"product_id": "PRD-11", "name": "Backpack", "price": 4999, "stock": 11},
+  {"product_id": "PRD-12", "name": "Wireless Charger", "price": 3499, "stock": 19}
+]
